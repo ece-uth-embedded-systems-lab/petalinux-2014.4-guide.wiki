@@ -3,6 +3,7 @@ Welcome to the petalinux-2014.4-guide wiki!
 This guide will walk you through a petalinux sdk experience.
 
 The structure of the guide is the following:
+
 0. [Home](https://github.com/ece-uth-embedded-systems-lab/petalinux-2014.4-guide/wiki)
 
 ## The Lab setup
