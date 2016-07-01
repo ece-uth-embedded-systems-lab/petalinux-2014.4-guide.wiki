@@ -1,0 +1,2 @@
+1. (Home)[https://github.com/ece-uth-embedded-systems-lab/petalinux-2014.4-guide/wiki]
+2. (Petalinux Bringup)[https://github.com/ece-uth-embedded-systems-lab/petalinux-2014.4-guide/wiki/Petalinux-Bringup]
